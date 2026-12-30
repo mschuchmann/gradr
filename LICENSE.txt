@@ -1,0 +1,62 @@
+# Lizenz für Keiko
+
+© 2026 Marius Schuchmann. Alle Rechte vorbehalten.
+Kontakt: [Marius.schuchmann@gmx.de](mailto:Marius.schuchmann@gmx.de) · Stand: 28.12.2026
+
+**Kurz gesagt:** Du darfst dir Keiko hier ansehen. Benutzen darfst du es nur, wenn Marius Schuchmann es dir vorher erlaubt hat. Das gilt für alle, auch für einzelne Lehrkräfte und Referendare. Für die Erlaubnis kann eine Gebühr anfallen, bei kommerzieller Nutzung immer.
+
+Keiko ist keine Open-Source-Software und keine Freeware. Dass es öffentlich zu sehen und herunterzuladen ist, ist keine Erlaubnis zur Nutzung.
+
+## 1. Wofür diese Lizenz gilt
+
+Sie gilt für das Windows-Programm, die Web-App, die Anleitungen, die Bilder und alle übrigen Dateien von Keiko („Software“). Rechteinhaber ist Marius Schuchmann.
+
+Bibliotheken und Schriften anderer sind ausgenommen. Für sie gelten allein die Lizenzen in `DRITTANBIETER-LIZENZEN.txt`.
+
+## 2. Was ohne Erlaubnis gestattet ist
+
+Du darfst die öffentlichen Seiten mit Anleitung und Bildern ansehen und den Link dazu weitergeben.
+
+Unberührt bleiben die Rechte, die GitHub anderen Nutzern bei öffentlichen Repositorys einräumt (Ansehen und Kopieren innerhalb von GitHub), und gesetzliche Rechte, die sich nicht ausschließen lassen.
+
+## 3. Nutzung nur mit Erlaubnis
+
+Wer die Software installieren oder benutzen möchte, braucht vorher eine Erlaubnis des Rechteinhabers in Textform, zum Beispiel per E-Mail. Das gilt für Privatpersonen, Lehrkräfte sowie Referendarinnen und Referendare genauso wie für Schulen, Schulträger, Studienseminare, Behörden, Vereine und Firmen, auch zum Ausprobieren.
+
+Schreib dafür an Marius.schuchmann@gmx.de und nenn kurz, wer die Software wofür nutzen möchte. Ohne Antwort gibt es keine Erlaubnis.
+
+Die Erlaubnis gilt nur für die Person oder Einrichtung, der sie erteilt wurde, und nur in dem vereinbarten Umfang. Sie ist nicht übertragbar. Ist nichts anderes vereinbart, umfasst sie die Nutzung auf den eigenen Geräten für den eigenen Unterricht und Sicherungskopien für den eigenen Bedarf.
+
+## 4. Gebühren
+
+Der Rechteinhaber kann die Erlaubnis von einer Gebühr abhängig machen. Kommerzielle Nutzung ist immer gebührenpflichtig. Dazu gehören zum Beispiel Verkauf, Vermietung, kostenpflichtige Schulungen, Unterricht oder Nachhilfe auf eigene Rechnung und der Einsatz in Firmen.
+
+Höhe, Dauer und Umfang werden vor der Nutzung im Einzelfall vereinbart.
+
+## 5. Was ohne ausdrückliche Erlaubnis nicht gestattet ist
+
+Auch wer die Software nutzen darf, darf ohne gesonderte Erlaubnis nicht
+
+1. die Software oder Teile davon weitergeben oder an anderer Stelle bereitstellen,
+2. geänderte Fassungen oder darauf aufbauende Programme erstellen, veröffentlichen oder weitergeben,
+3. Hinweise auf den Rechteinhaber, diese Lizenz oder die Lizenzen Dritter entfernen.
+
+## 6. Deine Daten
+
+Alles, was du in die Software eingibst, gehört dir. Für den Datenschutz und die nötigen Genehmigungen deiner Schule bist du selbst verantwortlich.
+
+## 7. Gewährleistung und Haftung bei kostenloser Nutzung
+
+Wird die Software kostenlos überlassen, geschieht das so, wie sie ist. Es besteht kein Anspruch auf Updates, Hilfe oder Fehlerfreiheit. Bitte prüfe berechnete Noten, bevor du sie verwendest, und mach regelmäßig Sicherungen.
+
+Der Rechteinhaber haftet dann nur für Vorsatz und grobe Fahrlässigkeit sowie für arglistig verschwiegene Mängel. Unbeschränkt bleiben die Haftung für Schäden an Leben, Körper und Gesundheit und die Haftung nach dem Produkthaftungsgesetz.
+
+Für die Nutzung gegen Gebühr gilt, was dort vereinbart wird.
+
+## 8. Verstöße
+
+Wer gegen diese Lizenz verstößt, verliert eine erteilte Erlaubnis. Bei einem erstmaligen Verstoß lebt sie wieder auf, wenn er innerhalb von 30 Tagen nach einem Hinweis vollständig abgestellt ist. Ansprüche für die Zeit davor, auch auf eine angemessene Gebühr, bleiben bestehen.
+
+## 9. Sonstiges
+
+Für jede Version gilt die Lizenz, die ihr beiliegt. Spätere Versionen können unter anderen Bedingungen erscheinen. Es gilt deutsches Recht. Zwingende Schutzvorschriften des Landes, in dem Verbraucher wohnen, bleiben erhalten. Ist eine Regel unwirksam, gelten die übrigen weiter.
